@@ -2,8 +2,8 @@ Welcome to the evangelism wiki!
 
 # Slides from evangelists
 
-- [The Road to io.js](https://www.youtube.com/watch?v=4oXdl2oE43g&utm_content=buffer74d37&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) by @mikeal Feb/2015
-- [Introduction to io.js](http://rosskukulinski.github.io/iojs_talk/#/) by @rosskukulinski Jan/2015
-- [io.jsについて知っていること](https://speakerdeck.com/yosuke_furukawa/io-dot-js-dong-jing-nodexue-yuan-15shi-xian-mu) by @yosuke-furukawa Feb/2015
-- [An Introduction to io.js](https://vimeo.com/121707989) at [BayNode](http://www.meetup.com/BayNode/events/220246228/) by @subfuzion Mar/2015
-- [io.js Current State and Roadmap](http://goo.gl/GZf5uv) at [NodeJS Israel](http://www.meetup.com/NodeJS-Israel/events/220928920/) by @subfuzion Mar/2015
+- [The Road to io.js](https://www.youtube.com/watch?v=4oXdl2oE43g&utm_content=buffer74d37&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) by [@mikeal](https://twitter.com/mikeal) Feb/2015
+- [Introduction to io.js](http://rosskukulinski.github.io/iojs_talk/#/) by [@rosskukulinski](https://twitter.com/rosskukulinski) Jan/2015
+- [io.jsについて知っていること](https://speakerdeck.com/yosuke_furukawa/io-dot-js-dong-jing-nodexue-yuan-15shi-xian-mu) by [@yosuke-furukawa](https://twitter.com/yosuke_furukawa) Feb/2015
+- [An Introduction to io.js](https://vimeo.com/121707989) at [BayNode](http://www.meetup.com/BayNode/events/220246228/) by [@subfuzion](https://twitter.com/subfuzion) Mar/2015
+- [io.js Current State and Roadmap](http://goo.gl/GZf5uv) at [NodeJS Israel](http://www.meetup.com/NodeJS-Israel/events/220928920/) by [@subfuzion](https://twitter.com/subfuzion) Mar/2015
