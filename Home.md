@@ -11,3 +11,4 @@ Welcome to the evangelism wiki!
 - **[io.js new features repo](https://github.com/yosuke-furukawa/iojs-new-features)** by [@yosuke-furukawa](https://twitter.com/yosuke_furukawa) May/2015
 - **[io.js 2.0 ES6 Features GitHub repo](https://github.com/tonypujals/demo-iojs-es6)** by [@subfuzion](https://twitter.com/subfuzion) May/2015
 - **[io.js 2.0 ES6 Features slide deck](https://github.com/tonypujals/demo-iojs-es6/raw/master/presentation.pdf)** by [@subfuzion](https://twitter.com/subfuzion) May/2015
+- **[Node.js Foundation Officially Launches Today](https://www.linkedin.com/pulse/announcing-nodejs-foundation-tony-pujals)** by [@subfuzion](https://twitter.com/subfuzion) Jun/2015
