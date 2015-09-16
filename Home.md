@@ -12,6 +12,6 @@ Welcome to the evangelism wiki!
 - **[io.js 2.0 ES6 Features GitHub repo](https://github.com/tonypujals/demo-iojs-es6)** by [@subfuzion](https://twitter.com/subfuzion) May/2015
 - **[io.js 2.0 ES6 Features slide deck](https://github.com/tonypujals/demo-iojs-es6/raw/master/presentation.pdf)** by [@subfuzion](https://twitter.com/subfuzion) May/2015
 - **[Node.js Foundation Officially Launches Today](https://www.linkedin.com/pulse/announcing-nodejs-foundation-tony-pujals)** by [@subfuzion](https://twitter.com/subfuzion) Jun/2015
-- **[Node.js Performance Monitoring - A DYI approach.](http://slides.com/danielkhan/nodejs-performance-monitoring-diy)** by [@danielkhan](https://twitter.com/dkhan) June/2015
-- **[From 0 to Node. An intro to core concepts.](http://slides.com/danielkhan/deck-4?token=usb_NXPC)** by [@danielkhan](https://twitter.com/dkhan) Sept/2015
+- **[Node.js Performance Monitoring - A DYI approach.](http://slides.com/danielkhan/nodejs-performance-monitoring-diy)** by [@dkhan](https://twitter.com/dkhan) June/2015
+- **[From 0 to Node. An intro to core concepts.](http://slides.com/danielkhan/deck-4?token=usb_NXPC)** by [@dkhan](https://twitter.com/dkhan) Sept/2015
 
